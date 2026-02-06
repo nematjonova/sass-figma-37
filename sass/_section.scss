@@ -1,0 +1,152 @@
+.first{
+    display: flex;
+    flex-direction: column;
+    gap: 49px ;
+    padding: 15px 50px;
+    .texts {
+   img{
+    width: 1360px;
+   }
+    }
+    .cards{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        margin-top: 49px;
+        .card{
+            width: 333px;
+            background-color: #F1F1F1;
+height: 433px;
+opacity: 1;
+border-radius: 16px;
+.cardimg{
+    img{
+        border-top-left-radius: 16px;
+        border-top-right-radius: 16px;
+    }
+}
+.cardtext{
+padding: 17px 31px;
+display: flex;
+flex-direction: column;
+gap: 15px;
+}
+.h5{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+        }
+    }
+ @media (max-width:768px) {
+   .texts{
+    img{
+        
+    width: 700px;
+    }
+   }
+   .cards{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+   }
+}
+}
+
+.nine{
+    padding: 87px 67px;
+    background-color: #000312;
+    border-radius: 50px;
+    width: 1240px;
+height: 900px;
+border-radius: 50px;
+background: #1400FF;
+@media (max-width:768px) {
+    display: flex;
+    flex-direction: column;
+    width: 600px;
+    height: 1507px;
+    
+}
+h1{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 54px;
+color: #fff;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+span{
+    font-family: Montserrat;
+font-weight: 700;
+font-size: 54px;
+color: #1400FF;
+line-height: 100%;
+letter-spacing: 0%;
+
+}
+margin-top: 100px;
+margin-left: 130px;
+display: flex;
+align-items: center;
+gap: 100px;
+.nineimg{
+    img{
+        width: 500px;
+    }
+}
+.ninetext{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+.inp{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+p{
+    font-family: Montserrat;
+font-weight: 600;
+font-size: 14px;
+color: #fff;
+line-height: 24px;
+letter-spacing: 1%;
+}
+button{
+    width: 545px;
+    color: #1400FF;
+height: 50px;
+opacity: 1;
+gap: 10px;
+padding-top: 12px;
+padding-right: 24px;
+padding-bottom: 12px;
+padding-left: 24px;
+font-family: Montserrat;
+font-weight: 700;
+border-radius: 1px;
+font-size: 16px;
+background-color: #fff;
+line-height: 100%;
+letter-spacing: 0%;
+text-transform: uppercase;
+}
+}
+.firsts{
+    display: flex;
+    flex-direction: column;
+    gap: 68px;
+    padding: 93px 60px;
+    .card{
+        display: flex;
+        gap: 30px;
+    }
+    @media (max-width:788px) {
+        .card{
+            display: flex;
+            flex-direction: column;
+        }
+    }
+}

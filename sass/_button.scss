@@ -1,0 +1,62 @@
+button{
+    border: none;
+    padding: 9px 26px;
+    font-family: DM Sans;
+font-weight: 500;
+font-style: Medium;
+font-size: 15px;
+color: #fff;
+line-height: 27.75px;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+background-color: #1400FF;
+border-radius: 46px;
+}
+.vive{
+    width: 1322px;
+height: 105px;
+opacity: 1;
+gap: 10px;
+border-radius: 10px;
+border: 1px solid #000000;
+background: none;
+font-family: Goldman;
+font-weight: 400;
+font-style: Regular;
+font-size: 26px;
+color: #000000;
+line-height: 25.9px;
+letter-spacing: 0%;
+vertical-align: middle;
+@media (max-width:768px) {
+    width: 398px;
+height: 74px;
+border-radius: 10px;
+opacity: 1;
+gap: 10px;
+border-width: 1px;
+text-align: center;
+}
+}
+.view{
+    display: flex;
+    justify-content: center;
+    padding: 70px 100px;
+}
+input{
+    width: 545px;
+height: 50px;
+opacity: 1;
+border-width: 1px;
+gap: 10px;
+padding-top: 12px;
+padding-right: 20px;
+padding-bottom: 12px;
+padding-left: 20px;
+border: 1px solid #E0E0E0;
+background: none;
+}
+input::placeholder{
+    color: #E0E0E0;
+}
